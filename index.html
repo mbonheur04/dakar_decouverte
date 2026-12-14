@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dakar Découverte — Accueil</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-stone-50 text-stone-800 min-h-screen flex flex-col">
+  <!-- Barre de navigation -->
+  <header class="bg-white border-b border-stone-200 sticky top-0 z-10">
+    <div class="max-w-6xl mx-auto px-4 py-4 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <a href="index.html" class="text-2xl font-bold tracking-tight text-amber-700 focus:outline-none focus:ring-2 focus:ring-amber-500 rounded">
+        Dakar Découverte
+      </a>
+      <nav aria-label="Navigation principale" class="flex flex-wrap items-center justify-center gap-3 sm:gap-6 text-sm font-medium">
+        <a href="index.html" class="text-amber-700 underline underline-offset-4 focus:outline-none focus:ring-2 focus:ring-amber-500 rounded px-2 py-1">
+          Accueil
+        </a>
+        <a href="lieux.html" class="text-stone-700 hover:text-amber-700 focus:outline-none focus:ring-2 focus:ring-amber-500 rounded px-2 py-1 transition">
+          Liste des lieux
+        </a>
+        <a href="proposer.html" class="bg-amber-600 text-white hover:bg-amber-700 focus:outline-none focus:ring-2 focus:ring-amber-500 focus:ring-offset-2 rounded-lg px-4 py-2 transition">
+          Proposer un lieu
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Section héro -->
+  <main class="flex-1">
+    <section class="bg-amber-900 text-white">
+      <div class="max-w-6xl mx-auto px-4 py-16 md:py-24 grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
+        <div class="space-y-6">
+          <span class="inline-block bg-amber-800 text-amber-200 text-xs font-semibold uppercase tracking-wider px-3 py-1 rounded-full">
+            Région de Dakar
+          </span>
+          <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-tight">
+            Explorez les pépites culturelles, naturelles et gourmandes de Dakar
+          </h1>
+          <p class="text-amber-100 text-base sm:text-lg leading-relaxed">
+            <strong>Dakar Découverte</strong> aide les habitants et les visiteurs à repérer des lieux culturels,
+            des espaces de loisirs, des sites naturels et de bonnes tables à travers la capitale et ses environs.
+          </p>
+          <div class="flex flex-wrap gap-4 pt-2">
+            <a href="lieux.html" class="bg-amber-500 text-stone-950 font-semibold hover:bg-amber-400 focus:outline-none focus:ring-2 focus:ring-white rounded-lg px-6 py-3 transition">
+              Découvrir la liste des lieux
+            </a>
+            <a href="proposer.html" class="border border-amber-300 text-white hover:bg-amber-800 focus:outline-none focus:ring-2 focus:ring-white rounded-lg px-6 py-3 transition">
+              Proposer une adresse
+            </a>
+          </div>
+        </div>
+        <div class="rounded-2xl overflow-hidden shadow-xl border border-amber-700/60">
+          <img
+            src="https://images.unsplash.com/photo-1590523277543-a94d2e4eb00b?auto=format&fit=crop&w=1000&q=80"
+            alt="Vue côtière ensoleillée à Dakar"
+            class="w-full h-72 sm:h-80 object-cover"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- Lieux mis en avant -->
+    <section class="max-w-6xl mx-auto px-4 py-14">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
+        <div>
+          <h2 class="text-2xl sm:text-3xl font-bold text-stone-900">À la une à Dakar</h2>
+          <p class="text-stone-600 mt-1">Quelques lieux incontournables pour commencer votre balade.</p>
+        </div>
+        <a href="lieux.html" class="text-amber-700 font-semibold hover:text-amber-800 hover:underline focus:outline-none focus:ring-2 focus:ring-amber-500 rounded">
+          Voir tous les lieux →
+        </a>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <article class="bg-white rounded-xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-md transition flex flex-col">
+          <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=800&q=80" alt="Musée des Civilisations Noires" class="h-48 w-full object-cover" />
+          <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+            <div class="space-y-2">
+              <span class="text-xs font-semibold uppercase tracking-wide text-amber-700 bg-amber-50 px-2.5 py-1 rounded">Culture</span>
+              <h3 class="text-lg font-bold text-stone-900">Musée des Civilisations Noires</h3>
+              <p class="text-sm text-stone-500">Plateau / Place Soweto, Dakar</p>
+              <p class="text-sm text-stone-600">Un espace architectural majeur dédié au patrimoine et à la création contemporaine.</p>
+            </div>
+            <a href="detail.html" class="inline-block text-center bg-stone-900 text-white text-sm font-medium hover:bg-amber-700 focus:outline-none focus:ring-2 focus:ring-amber-500 rounded-lg py-2.5 px-4 transition">
+              Voir la fiche détaillée
+            </a>
+          </div>
+        </article>
+
+        <article class="bg-white rounded-xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-md transition flex flex-col">
+          <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80" alt="Plage et corniche des Almadies" class="h-48 w-full object-cover" />
+          <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+            <div class="space-y-2">
+              <span class="text-xs font-semibold uppercase tracking-wide text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded">Site naturel</span>
+              <h3 class="text-lg font-bold text-stone-900">Pointe des Almadies</h3>
+              <p class="text-sm text-stone-500">Almadies, Dakar</p>
+              <p class="text-sm text-stone-600">La pointe la plus occidentale du continent africain, idéale au coucher du soleil.</p>
+            </div>
+            <a href="detail.html" class="inline-block text-center bg-stone-900 text-white text-sm font-medium hover:bg-amber-700 focus:outline-none focus:ring-2 focus:ring-amber-500 rounded-lg py-2.5 px-4 transition">
+              Voir la fiche détaillée
+            </a>
+          </div>
+        </article>
+
+        <article class="bg-white rounded-xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-md transition flex flex-col">
+          <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=800&q=80" alt="Restaurant face à l'océan à Ngor" class="h-48 w-full object-cover" />
+          <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+            <div class="space-y-2">
+              <span class="text-xs font-semibold uppercase tracking-wide text-rose-700 bg-rose-50 px-2.5 py-1 rounded">Restauration</span>
+              <h3 class="text-lg font-bold text-stone-900">Terrasse de Ngor</h3>
+              <p class="text-sm text-stone-500">Ngor, Dakar</p>
+              <p class="text-sm text-stone-600">Poissons grillés et cuisine locale face à l'océan dans une ambiance conviviale.</p>
+            </div>
+            <a href="detail.html" class="inline-block text-center bg-stone-900 text-white text-sm font-medium hover:bg-amber-700 focus:outline-none focus:ring-2 focus:ring-amber-500 rounded-lg py-2.5 px-4 transition">
+              Voir la fiche détaillée
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-stone-900 text-stone-300 py-6 text-center text-sm">
+    <p>Dakar Découverte — Projet statique Tailwind CSS</p>
+  </footer>
+</body>
+</html>

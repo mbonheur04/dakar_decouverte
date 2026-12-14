@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dakar Découverte — Liste des lieux</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-stone-50 text-stone-800 min-h-screen flex flex-col">
+  <header class="bg-white border-b border-stone-200 sticky top-0 z-10">
+    <div class="max-w-6xl mx-auto px-4 py-4 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <a href="index.html" class="text-2xl font-bold tracking-tight text-amber-700 focus:outline-none focus:ring-2 focus:ring-amber-500 rounded">
+        Dakar Découverte
+      </a>
+      <nav aria-label="Navigation principale" class="flex flex-wrap items-center justify-center gap-3 sm:gap-6 text-sm font-medium">
+        <a href="index.html" class="text-stone-700 hover:text-amber-700 focus:outline-none focus:ring-2 focus:ring-amber-500 rounded px-2 py-1 transition">
+          Accueil
+        </a>
+        <a href="lieux.html" class="text-amber-700 underline underline-offset-4 focus:outline-none focus:ring-2 focus:ring-amber-500 rounded px-2 py-1">
+          Liste des lieux
+        </a>
+        <a href="proposer.html" class="bg-amber-600 text-white hover:bg-amber-700 focus:outline-none focus:ring-2 focus:ring-amber-500 focus:ring-offset-2 rounded-lg px-4 py-2 transition">
+          Proposer un lieu
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-6xl w-full mx-auto px-4 py-10">
+    <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-8">
+      <div>
+        <h1 class="text-3xl font-bold text-stone-900">Liste des lieux à découvrir</h1>
+        <p class="text-stone-600 mt-1">6 lieux sélectionnés dans la région de Dakar.</p>
+      </div>
+      <!-- Filtres visuels statiques (Flexbox) -->
+      <div class="flex flex-wrap gap-2">
+        <span class="px-3 py-1.5 rounded-full text-xs font-semibold bg-amber-700 text-white">Tous</span>
+        <span class="px-3 py-1.5 rounded-full text-xs font-semibold bg-white border border-stone-300 text-stone-700 hover:border-amber-600 hover:text-amber-700 cursor-pointer transition">Culture</span>
+        <span class="px-3 py-1.5 rounded-full text-xs font-semibold bg-white border border-stone-300 text-stone-700 hover:border-amber-600 hover:text-amber-700 cursor-pointer transition">Site naturel</span>
+        <span class="px-3 py-1.5 rounded-full text-xs font-semibold bg-white border border-stone-300 text-stone-700 hover:border-amber-600 hover:text-amber-700 cursor-pointer transition">Loisirs</span>
+        <span class="px-3 py-1.5 rounded-full text-xs font-semibold bg-white border border-stone-300 text-stone-700 hover:border-amber-600 hover:text-amber-700 cursor-pointer transition">Restauration</span>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <!-- 1 -->
+      <article class="bg-white rounded-xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-md flex flex-col transition">
+        <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=800&q=80" alt="Musée des Civilisations Noires" class="h-48 w-full object-cover" />
+        <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+          <div class="space-y-2">
+            <span class="inline-block text-xs font-semibold uppercase tracking-wide text-amber-700 bg-amber-50 px-2.5 py-1 rounded">Culture</span>
+            <h2 class="text-lg font-bold text-stone-900">Musée des Civilisations Noires</h2>
+            <p class="text-sm text-stone-500">Plateau, Dakar</p>
+            <p class="text-sm text-stone-600">Expositions permanentes et temporaires célébrant les arts et histoires africains.</p>
+          </div>
+          <a href="detail.html" class="block text-center bg-amber-600 text-white text-sm font-medium hover:bg-amber-700 focus:outline-none focus:ring-2 focus:ring-amber-500 rounded-lg py-2.5 px-4 transition">
+            Voir la fiche détaillée
+          </a>
+        </div>
+      </article>
+
+      <!-- 2 -->
+      <article class="bg-white rounded-xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-md flex flex-col transition">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80" alt="Pointe des Almadies" class="h-48 w-full object-cover" />
+        <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+          <div class="space-y-2">
+            <span class="inline-block text-xs font-semibold uppercase tracking-wide text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded">Site naturel</span>
+            <h2 class="text-lg font-bold text-stone-900">Pointe des Almadies</h2>
+            <p class="text-sm text-stone-500">Almadies, Dakar</p>
+            <p class="text-sm text-stone-600">Rochers volcaniques, brise marine et couchers de soleil panoramiques sur l'Atlantique.</p>
+          </div>
+          <a href="detail.html" class="block text-center bg-amber-600 text-white text-sm font-medium hover:bg-amber-700 focus:outline-none focus:ring-2 focus:ring-amber-500 rounded-lg py-2.5 px-4 transition">
+            Voir la fiche détaillée
+          </a>
+        </div>
+      </article>
+
+      <!-- 3 -->
+      <article class="bg-white rounded-xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-md flex flex-col transition">
+        <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=800&q=80" alt="Terrasse de Ngor" class="h-48 w-full object-cover" />
+        <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+          <div class="space-y-2">
+            <span class="inline-block text-xs font-semibold uppercase tracking-wide text-rose-700 bg-rose-50 px-2.5 py-1 rounded">Restauration</span>
+            <h2 class="text-lg font-bold text-stone-900">Terrasse de Ngor</h2>
+            <p class="text-sm text-stone-500">Village de Ngor, Dakar</p>
+            <p class="text-sm text-stone-600">Spécialités de la mer, plats sénégalais et vue directe sur l'île de Ngor.</p>
+          </div>
+          <a href="detail.html" class="block text-center bg-amber-600 text-white text-sm font-medium hover:bg-amber-700 focus:outline-none focus:ring-2 focus:ring-amber-500 rounded-lg py-2.5 px-4 transition">
+            Voir la fiche détaillée
+          </a>
+        </div>
+      </article>
+
+      <!-- 4 -->
+      <article class="bg-white rounded-xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-md flex flex-col transition">
+        <img src="https://images.unsplash.com/photo-1518998053901-5348d3961a04?auto=format&fit=crop&w=800&q=80" alt="Village des Arts de Dakar" class="h-48 w-full object-cover" />
+        <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+          <div class="space-y-2">
+            <span class="inline-block text-xs font-semibold uppercase tracking-wide text-amber-700 bg-amber-50 px-2.5 py-1 rounded">Culture</span>
+            <h2 class="text-lg font-bold text-stone-900">Village des Arts</h2>
+            <p class="text-sm text-stone-500">Route de l'Aéroport, Dakar</p>
+            <p class="text-sm text-stone-600">Ateliers d'artistes, peinture, sculpture et rencontres créatives au cœur de la ville.</p>
+          </div>
+          <a href="detail.html" class="block text-center bg-amber-600 text-white text-sm font-medium hover:bg-amber-700 focus:outline-none focus:ring-2 focus:ring-amber-500 rounded-lg py-2.5 px-4 transition">
+            Voir la fiche détaillée
+          </a>
+        </div>
+      </article>
+
+      <!-- 5 -->
+      <article class="bg-white rounded-xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-md flex flex-col transition">
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=80" alt="Réserve naturelle de Hann" class="h-48 w-full object-cover" />
+        <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+          <div class="space-y-2">
+            <span class="inline-block text-xs font-semibold uppercase tracking-wide text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded">Site naturel</span>
+            <h2 class="text-lg font-bold text-stone-900">Parc Forestier et Zoologique de Hann</h2>
+            <p class="text-sm text-stone-500">Baie de Hann, Dakar</p>
+            <p class="text-sm text-stone-600">Un grand poumon vert ombragé propice à la marche, à la détente et aux sorties en famille.</p>
+          </div>
+          <a href="detail.html" class="block text-center bg-amber-600 text-white text-sm font-medium hover:bg-amber-700 focus:outline-none focus:ring-2 focus:ring-amber-500 rounded-lg py-2.5 px-4 transition">
+            Voir la fiche détaillée
+          </a>
+        </div>
+      </article>
+
+      <!-- 6 -->
+      <article class="bg-white rounded-xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-md flex flex-col transition">
+        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=80" alt="Café et espace loisirs au Plateau" class="h-48 w-full object-cover" />
+        <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+          <div class="space-y-2">
+            <span class="inline-block text-xs font-semibold uppercase tracking-wide text-sky-700 bg-sky-50 px-2.5 py-1 rounded">Loisirs</span>
+            <h2 class="text-lg font-bold text-stone-900">Espace Détente du Plateau</h2>
+            <p class="text-sm text-stone-500">Avenue Léopold Sédar Senghor, Plateau</p>
+            <p class="text-sm text-stone-600">Lieu convivial pour lire, se retrouver entre amis et profiter d'animations culturelles.</p>
+          </div>
+          <a href="detail.html" class="block text-center bg-amber-600 text-white text-sm font-medium hover:bg-amber-700 focus:outline-none focus:ring-2 focus:ring-amber-500 rounded-lg py-2.5 px-4 transition">
+            Voir la fiche détaillée
+          </a>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="bg-stone-900 text-stone-300 py-6 text-center text-sm">
+    <p>Dakar Découverte — Projet statique Tailwind CSS</p>
+  </footer>
+</body>
+</html>

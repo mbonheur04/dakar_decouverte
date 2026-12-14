@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dakar Découverte — Proposer un lieu</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-stone-50 text-stone-800 min-h-screen flex flex-col">
+  <header class="bg-white border-b border-stone-200 sticky top-0 z-10">
+    <div class="max-w-6xl mx-auto px-4 py-4 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <a href="index.html" class="text-2xl font-bold tracking-tight text-amber-700 focus:outline-none focus:ring-2 focus:ring-amber-500 rounded">
+        Dakar Découverte
+      </a>
+      <nav aria-label="Navigation principale" class="flex flex-wrap items-center justify-center gap-3 sm:gap-6 text-sm font-medium">
+        <a href="index.html" class="text-stone-700 hover:text-amber-700 focus:outline-none focus:ring-2 focus:ring-amber-500 rounded px-2 py-1 transition">
+          Accueil
+        </a>
+        <a href="lieux.html" class="text-stone-700 hover:text-amber-700 focus:outline-none focus:ring-2 focus:ring-amber-500 rounded px-2 py-1 transition">
+          Liste des lieux
+        </a>
+        <a href="proposer.html" class="bg-amber-700 text-white focus:outline-none focus:ring-2 focus:ring-amber-500 focus:ring-offset-2 rounded-lg px-4 py-2">
+          Proposer un lieu
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-3xl w-full mx-auto px-4 py-10">
+    <div class="mb-8">
+      <h1 class="text-3xl font-bold text-stone-900">Proposer un lieu</h1>
+      <p class="text-stone-600 mt-1">
+        Partagez une adresse ou un endroit à découvrir dans la région de Dakar.
+      </p>
+    </div>
+
+    <form action="#" method="post" class="bg-white rounded-2xl border border-stone-200 p-6 sm:p-8 shadow-sm space-y-6">
+      <div>
+        <label for="nom" class="block text-sm font-semibold text-stone-800 mb-2">
+          Nom du lieu <span class="text-rose-600">*</span>
+        </label>
+        <input
+          type="text"
+          id="nom"
+          name="nom"
+          required
+          placeholder="Ex. : Corniche Ouest, Galerie locale..."
+          class="w-full rounded-lg border border-stone-300 px-4 py-2.5 text-sm text-stone-900 placeholder:text-stone-400 hover:border-stone-400 focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-amber-500 transition"
+        />
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+        <div>
+          <label for="categorie" class="block text-sm font-semibold text-stone-800 mb-2">
+            Catégorie <span class="text-rose-600">*</span>
+          </label>
+          <select
+            id="categorie"
+            name="categorie"
+            required
+            class="w-full rounded-lg border border-stone-300 bg-white px-4 py-2.5 text-sm text-stone-900 hover:border-stone-400 focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-amber-500 transition"
+          >
+            <option value="">Sélectionner une catégorie</option>
+            <option value="culture">Culture</option>
+            <option value="loisirs">Loisirs</option>
+            <option value="nature">Site naturel</option>
+            <option value="restauration">Restauration</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="adresse" class="block text-sm font-semibold text-stone-800 mb-2">
+            Adresse ou zone <span class="text-rose-600">*</span>
+          </label>
+          <input
+            type="text"
+            id="adresse"
+            name="adresse"
+            required
+            placeholder="Ex. : Mermoz, Plateau, Yoff..."
+            class="w-full rounded-lg border border-stone-300 px-4 py-2.5 text-sm text-stone-900 placeholder:text-stone-400 hover:border-stone-400 focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-amber-500 transition"
+          />
+        </div>
+      </div>
+
+      <div>
+        <label for="description" class="block text-sm font-semibold text-stone-800 mb-2">
+          Description <span class="text-rose-600">*</span>
+        </label>
+        <textarea
+          id="description"
+          name="description"
+          rows="4"
+          required
+          placeholder="Décrivez ce qui rend ce lieu intéressant..."
+          class="w-full rounded-lg border border-stone-300 px-4 py-2.5 text-sm text-stone-900 placeholder:text-stone-400 hover:border-stone-400 focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-amber-500 transition"
+        ></textarea>
+      </div>
+
+      <div>
+        <label for="image" class="block text-sm font-semibold text-stone-800 mb-2">
+          Adresse d'image <span class="text-stone-400 font-normal">(facultative)</span>
+        </label>
+        <input
+          type="url"
+          id="image"
+          name="image"
+          placeholder="https://exemple.com/photo-lieu.jpg"
+          class="w-full rounded-lg border border-stone-300 px-4 py-2.5 text-sm text-stone-900 placeholder:text-stone-400 hover:border-stone-400 focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-amber-500 transition"
+        />
+      </div>
+
+      <div>
+        <label for="horaires" class="block text-sm font-semibold text-stone-800 mb-2">
+          Horaires ou indication à leur sujet
+        </label>
+        <input
+          type="text"
+          id="horaires"
+          name="horaires"
+          placeholder="Ex. : Ouvert tous les jours de 9h à 20h, ou accès libre"
+          class="w-full rounded-lg border border-stone-300 px-4 py-2.5 text-sm text-stone-900 placeholder:text-stone-400 hover:border-stone-400 focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-amber-500 transition"
+        />
+      </div>
+
+      <div class="flex flex-col-reverse sm:flex-row sm:justify-end gap-3 pt-2">
+        <a
+          href="lieux.html"
+          class="text-center px-5 py-2.5 rounded-lg border border-stone-300 text-sm font-semibold text-stone-700 hover:bg-stone-100 focus:outline-none focus:ring-2 focus:ring-amber-500 transition"
+        >
+          Annuler
+        </a>
+        <button
+          type="submit"
+          class="px-6 py-2.5 rounded-lg bg-amber-600 text-sm font-semibold text-white hover:bg-amber-700 focus:outline-none focus:ring-2 focus:ring-amber-500 focus:ring-offset-2 cursor-pointer transition"
+        >
+          Envoyer la proposition
+        </button>
+      </div>
+    </form>
+  </main>
+
+  <footer class="bg-stone-900 text-stone-300 py-6 text-center text-sm">
+    <p>Dakar Découverte — Projet statique Tailwind CSS</p>
+  </footer>
+</body>
+</html>

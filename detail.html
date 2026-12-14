@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dakar Découverte — Détail du lieu</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-stone-50 text-stone-800 min-h-screen flex flex-col">
+  <header class="bg-white border-b border-stone-200 sticky top-0 z-10">
+    <div class="max-w-6xl mx-auto px-4 py-4 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <a href="index.html" class="text-2xl font-bold tracking-tight text-amber-700 focus:outline-none focus:ring-2 focus:ring-amber-500 rounded">
+        Dakar Découverte
+      </a>
+      <nav aria-label="Navigation principale" class="flex flex-wrap items-center justify-center gap-3 sm:gap-6 text-sm font-medium">
+        <a href="index.html" class="text-stone-700 hover:text-amber-700 focus:outline-none focus:ring-2 focus:ring-amber-500 rounded px-2 py-1 transition">
+          Accueil
+        </a>
+        <a href="lieux.html" class="text-stone-700 hover:text-amber-700 focus:outline-none focus:ring-2 focus:ring-amber-500 rounded px-2 py-1 transition">
+          Liste des lieux
+        </a>
+        <a href="proposer.html" class="bg-amber-600 text-white hover:bg-amber-700 focus:outline-none focus:ring-2 focus:ring-amber-500 focus:ring-offset-2 rounded-lg px-4 py-2 transition">
+          Proposer un lieu
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-4xl w-full mx-auto px-4 py-10">
+    <div class="mb-6">
+      <a href="lieux.html" class="inline-flex items-center gap-2 text-sm font-semibold text-stone-700 hover:text-amber-700 focus:outline-none focus:ring-2 focus:ring-amber-500 rounded px-3 py-2 bg-white border border-stone-200 transition">
+        ← Retour à la liste des lieux
+      </a>
+    </div>
+
+    <article class="bg-white rounded-2xl border border-stone-200 overflow-hidden shadow-sm">
+      <img
+        src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=1200&q=80"
+        alt="Musée des Civilisations Noires à Dakar"
+        class="w-full h-64 sm:h-80 object-cover"
+      />
+
+      <div class="p-6 sm:p-8 space-y-6">
+        <div class="flex flex-wrap items-center justify-between gap-3 border-b border-stone-100 pb-5">
+          <div>
+            <span class="inline-block text-xs font-semibold uppercase tracking-wide text-amber-700 bg-amber-50 px-3 py-1 rounded-full mb-2">
+              Culture
+            </span>
+            <h1 class="text-2xl sm:text-3xl font-bold text-stone-900">
+              Musée des Civilisations Noires
+            </h1>
+            <p class="text-sm text-stone-500 mt-1">
+              Adresse : Place Soweto, Dakar-Plateau
+            </p>
+          </div>
+        </div>
+
+        <div class="space-y-3">
+          <h2 class="text-lg font-semibold text-stone-900">Description complète</h2>
+          <p class="text-stone-600 leading-relaxed">
+            Inauguré au cœur de Dakar, le Musée des Civilisations Noires offre un parcours riche à travers
+            l'histoire, les savoir-faire, les traditions et les expressions artistiques contemporaines
+            d'Afrique et de sa diaspora. Ses vastes espaces lumineux accueillent des collections permanentes,
+            des expositions temporaires ainsi que des rencontres culturelles ouvertes au public.
+          </p>
+        </div>
+
+        <div class="bg-amber-50/70 border border-amber-200/80 rounded-xl p-4 sm:p-5 space-y-1">
+          <h2 class="text-sm font-bold uppercase tracking-wide text-amber-900">Horaires d'ouverture</h2>
+          <p class="text-sm text-stone-700">
+            Mardi au dimanche : 10h00 – 19h00 (fermé le lundi ; horaires susceptibles de varier lors d'événements spéciaux).
+          </p>
+        </div>
+      </div>
+    </article>
+  </main>
+
+  <footer class="bg-stone-900 text-stone-300 py-6 text-center text-sm">
+    <p>Dakar Découverte — Projet statique Tailwind CSS</p>
+  </footer>
+</body>
+</html>
